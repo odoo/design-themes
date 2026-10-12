@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="theme_post_copy" model="ir.actions.server">
+        <field name="name">Hotel Theme: configure website</field>
+        <field name="model_id" ref="website.model_website"/>
+        <field name="state">code</field>
+        <field name="code"><![CDATA[
+utils = env['theme.utils']
+
+# Header presets
+utils.disable_view('website.header_call_to_action')
+utils.disable_view('website.header_search_box')
+utils.disable_view('website.header_text_element')
+
+# Footer presets
+utils.disable_view('website.footer_custom')
+
+# Shop presets
+utils.disable_view('website_sale.carousel_product_indicators_left')
+utils.disable_view('website_sale.cta_wrapper_large')
+utils.disable_view('website_sale.filmstrip_categories_bordered')
+utils.disable_view('website_sale.product_buy_now_large')
+utils.disable_view('website_sale.product_quantity_large')
+utils.disable_view('website_sale.products_attributes_collapsible')
+utils.disable_view('website_sale.products_categories_list_collapsible')
+utils.disable_view('website_sale_renting.shop_rental_datepicker_opt')
+
+utils.enable_view('website_sale.carousel_product_indicators_bottom')
+utils.enable_view('website_sale.cta_wrapper_boxed')
+utils.enable_view('website_sale.floating_bar')
+]]></field>
+    </record>
+</odoo>

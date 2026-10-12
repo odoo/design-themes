@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="theme_post_copy" model="ir.actions.server">
+        <field name="name">Anelusia Theme: configure website</field>
+        <field name="model_id" ref="website.model_website"/>
+        <field name="state">code</field>
+        <field name="code"><![CDATA[
+utils = env['theme.utils']
+utils.enable_view('website.template_footer_headline')
+
+if env['ir.module.module'].search_count([('name', '=', 'website_sale'), ('state', '=', 'installed')]):
+    utils.enable_view('website.template_header_sales_four')
+    env['website.assets'].make_scss_customization(
+        '/website/static/src/scss/options/user_values.scss',
+        {'header-template': 'sales_four'},
+    )
+else:
+    utils.enable_view('website.template_header_hamburger')
+    utils.enable_view('website.no_autohide_menu')
+
+# Set the header content width to full.
+utils.enable_view('website.header_width_full')
+]]></field>
+    </record>
+</odoo>
