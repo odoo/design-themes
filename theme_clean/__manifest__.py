@@ -31,7 +31,7 @@
     'configurator_snippets_addons': {
         'website_sale': {
             'homepage': [
-                ('website_sale.s_dynamic_snippet_category_list', 'after', 's_discovery'),
+                ('website_sale.s_dynamic_snippet_category_list', 'before', 's_numbers_showcase'),
             ],
         },
     },
