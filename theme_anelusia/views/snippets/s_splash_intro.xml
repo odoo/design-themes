@@ -8,7 +8,7 @@
         <attribute name="data-oe-shape-data">{"shape":"html_builder/Containers/03", "colors":{"c5": "o-color-3"}}</attribute>
     </xpath>
     <xpath expr="//div[hasclass('container')]" position="before">
-        <div class="o_we_shape o_html_builder_Containers_03" style="background-image: url('/html_editor/shape/html_builder/Containers/03.svg?c5=o-color-3');"/>
+        <div class="o_we_shape o_html_builder_Containers_03" aria-hidden="true" style="background-image: url('/html_editor/shape/html_builder/Containers/03.svg?c5=o-color-3');"/>
     </xpath>
     <xpath expr="//a[hasclass('o_scroll_button')]" position="replace"/>
     <xpath expr="//p[hasclass('lead')]" position="replace">
