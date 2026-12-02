@@ -42,7 +42,7 @@
                 'color': 'o_cc2',
                 'shape': {
                     'data-oe-shape-data': '{"shape":"web_editor/Connections/09", "colors":{"c5":"o-color-4"}, "flip":["x"]}',
-                    'element': """<div class="o_we_shape o_web_editor_Connections_09" style="background-image: url('/web_editor/shape/web_editor/Connections/09.svg?c5=o-color-4&amp;flip=x');""",
+                    'element': """<div class="o_we_shape o_web_editor_Connections_09" aria-hidden="true" style="background-image: url('/web_editor/shape/web_editor/Connections/09.svg?c5=o-color-4&amp;flip=x');""",
                 },
             },
             'add_classes': [
