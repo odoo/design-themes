@@ -11,7 +11,7 @@
     <!-- Shape and Filter -->
     <xpath expr="//div[hasclass('container')]" position="before">
         <div class="o_we_bg_filter bg-black-50"/>
-        <div class="o_we_shape o_html_builder_Connections_01" style="background-image: url('/html_editor/shape/html_builder/Connections/01.svg?c5=o-color-3');"/>
+        <div class="o_we_shape o_html_builder_Connections_01" aria-hidden="true" style="background-image: url('/html_editor/shape/html_builder/Connections/01.svg?c5=o-color-3');"/>
     </xpath>
     <!-- CTA -->
     <xpath expr="//span[hasclass('s_cta_badge')]" position="replace" mode="inner">
