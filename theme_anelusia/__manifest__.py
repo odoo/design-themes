@@ -8,6 +8,7 @@
     'depends': ['website'],
     'data': [
         'data/generate_primary_template.xml',
+        'data/theme_post_copy.xml',
         'data/ir_asset.xml',
         'views/images_content.xml',
         'views/images_library.xml',
