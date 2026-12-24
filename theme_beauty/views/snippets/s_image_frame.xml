@@ -7,7 +7,7 @@
         <attribute name="data-oe-shape-data">{'shape':'html_builder/Bold/13','flip':[],'showOnMobile':false,'shapeAnimationSpeed':'0'}</attribute>
     </xpath>
     <xpath expr="//div[hasclass('container')]" position="before">
-        <div class="o_we_shape o_html_builder_Bold_13"/>
+        <div class="o_we_shape o_html_builder_Bold_13" aria-hidden="true"/>
     </xpath>
     <xpath expr="//img" position="attributes">
         <attribute name="style"/>

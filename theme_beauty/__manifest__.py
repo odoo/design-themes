@@ -41,7 +41,7 @@
                 'color': 'o_cc2',
                 'shape': {
                     'data-oe-shape-data': '{"shape":"web_editor/Bold/13", "colors":{"c5":"o-color-4"}}',
-                    'element': """<div class="o_we_shape o_web_editor_Bold_13" style="background-image: url('/web_editor/shape/web_editor/Bold/13.svg?c5=o-color-4');""",
+                    'element': """<div class="o_we_shape o_web_editor_Bold_13" aria-hidden="true" style="background-image: url('/web_editor/shape/web_editor/Bold/13.svg?c5=o-color-4');""",
                 },
             },
             'add_classes': [
